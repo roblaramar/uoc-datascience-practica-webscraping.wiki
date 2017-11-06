@@ -1,4 +1,4 @@
-En este repositorio hay cuatro archivos:
+En la pestaña 'Code' de este repositorio hay cuatro archivos:
 
 - Un archivo csv, que contiene el dataset.
 - Un archivo pdf, que contiene información sobre el dataset.
